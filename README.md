@@ -1,0 +1,1 @@
+It was great learning Git basic commands
